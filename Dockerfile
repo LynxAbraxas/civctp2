@@ -19,7 +19,7 @@ RUN apt-get update && \
     DEBIAN_FRONTEND=noninteractive TZ=Etc/UTC apt-get install -y --no-install-recommends \
     libsdl2-dev libsdl2-mixer-dev libsdl2-image-dev libtiff-dev \
     $( [ "${BTYP##*plain*}" ] || echo libavcodec-dev libavformat-dev libswscale-dev libavdevice-dev libavfilter-dev ) \
-    byacc gcc g++ binutils-gold automake make libtool unzip flex git ca-certificates
+    byacc gcc g++ binutils-gold automake make libtool unzip flex git ca-certificates patch
 
 ### set default compilers
 RUN cc --version && \
